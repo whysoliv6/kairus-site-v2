@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jax Orion - Web Designer & Developer</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Host+Grotesk:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background overlay -->
+    <div class="bg-overlay"></div>
+
+    <!-- Navigation bar -->
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="#home" class="nav-link" title="Home">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 19h3v-5q0-.425.288-.712T10 13h4q.425 0 .713.288T15 14v5h3v-9l-6-4.5L6 10zm-2 0v-9q0-.475.213-.9t.587-.7l6-4.5q.525-.4 1.2-.4t1.2.4l6 4.5q.375.275.588.7T20 10v9q0 .825-.588 1.413T18 21h-4q-.425 0-.712-.288T13 20v-5h-2v5q0 .425-.288.713T10 21H6q-.825 0-1.412-.587T4 19m8-6.75"/>
+                </svg>
+            </a>
+            <a href="#services" class="nav-link" title="Services">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="m8.8 10.95 2.15-2.175-1.4-1.425-1.1 1.1-1.4-1.4 1.075-1.1L7 4.825 4.825 7zm8.2 8.225L19.175 17l-1.125-1.125-1.1 1.075-1.4-1.4 1.075-1.1-1.425-1.4-2.15 2.15zM17.6 5l1.425 1.425zM7.25 21H3v-4.25l4.375-4.375L2 7l5-5 5.4 5.4 5.225-5.25 4.2 4.25-5.2 5.225L22 17l-5 5-5.375-5.375zM5 19h1.4l9.8-9.775L14.775 7.8 5 17.6zM15.5 8.525l-.725-.725L16.2 9.225z"/>
+                </svg>
+            </a>
+            <a href="#projects" class="nav-link" title="Projects">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M7.675 16 5.5 7 12 1l6.5 6-2.175 9zm1.575-2h5.5l1.525-6.325L13 4.65V7.3q.35.25.55.625t.2.825q0 .725-.513 1.238T12 10.5t-1.237-.513-.513-1.237q0-.45.2-.825T11 7.3V4.65L7.725 7.675zM4 21l.55-1.625q.2-.625.725-1T6.45 18h11.1q.65 0 1.175.375t.725 1L20 21z"/>
+                </svg>
+            </a>
+            <a href="#testimonials" class="nav-link" title="Testimonials">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 14h3.05l6.025-6.025L12.1 4.85 6 10.95zm7-6.075L12.075 7zM7.5 12.5v-.95l2.525-2.525.5.45.45.5L8.45 12.5zm3.025-3.025.45.5-.95-.95zm.65 4.525H18v-2h-4.825zM2 22V2h20v16H6zm3.15-6H20V4H4v13.125zM4 16V4z"/>
+                </svg>
+            </a>
+            <a href="#toolkit" class="nav-link" title="Toolkit">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M7 6V5q0-.825.588-1.412T9 3h6q.825 0 1.413.588T17 5v1h.7q.575 0 1.075.325t.725.875l2.35 5.4q.075.2.113.4t.037.4V18q0 .825-.587 1.413T20 20H4q-.825 0-1.412-.587T2 18v-4.6q0-.2.038-.4t.112-.4L4.5 7.2q.225-.55.725-.875T6.3 6zm2 0h6V5H9zm-2 6v-.025q0-.425.288-.712T8 10.974t.713.288.287.712V12h6v-.025q0-.425.288-.712t.712-.288.713.288.287.712V12h2.4l-1.7-4H6.3l-1.7 4zm0 2H4v4h16v-4h-3v.025q0 .425-.288.713t-.712.287-.712-.288-.288-.712V14H9v.025q0 .425-.288.713T8 15.025t-.712-.288T7 14.026zm5 0"/>
+                </svg>
+            </a>
+            <a href="#faq" class="nav-link" title="FAQ">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 22q-3.475-.875-5.738-3.988T4 11.1V5l8-3 8 3v6.1q0 3.8-2.262 6.913T12 22m0-2.1q2.6-.825 4.3-3.3t1.7-5.5V6.375l-6-2.25-6 2.25V11.1q0 3.025 1.7 5.5t4.3 3.3m0-2.9q.425 0 .738-.312t.312-.738-.312-.737T12 14.9t-.737.313-.313.737.313.738T12 17m-.725-3.2h1.5v-.55q0-.275.125-.525.15-.35.4-.587t.525-.488q.425-.425.738-.95t.312-1.15q0-1.125-.862-1.838T12 7q-1 0-1.787.575T9.15 9.1l1.35.55q.15-.5.563-.85T12 8.45q.55 0 .963.325t.412.825q0 .425-.262.788t-.588.662q-.3.275-.6.563t-.475.662q-.175.35-.175.738z"/>
+                </svg>
+            </a>
+        </div>
+        <button class="nav-cta-btn" onclick="openBookModal()">
+            <span>Get started</span>
+        </button>
+    </nav>
+
+    <!-- Main content -->
+    <main class="container">
+        <!-- Hero section -->
+        <section id="home" class="hero-section">
+            <div class="hero-header">
+                <div class="profile-group">
+                    <img src="https://framerusercontent.com/images/HoapOcz8wouagNszjj3eSxqjZc.jpeg" alt="Jax Orion" class="profile-img">
+                    <div>
+                        <h5>Jax Orion</h5>
+                        <p class="text-small">Web Designer & Developer</p>
+                    </div>
+                </div>
+                <div class="open-slots-group">
+                    <div class="green-dot"></div>
+                    <p class="text-small">3 Open slots</p>
+                </div>
+            </div>
+
+            <div class="review-badge">
+                <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M7.625 6.4 12 .725 16.375 6.4l6.85 2.3-4.325 6.125.175 6.825L12 19.675 4.925 21.65 5.1 14.8.8 8.7z"/>
+                </svg>
+                <p class="text-small"><strong>100+ Satisfied Customers</strong></p>
+            </div>
+
+            <div class="hero-text-group">
+                <h1>Bringing Your Digital Vision to Life</h1>
+                <p>I design and develop stunning web experiences that engage users and drive results. Let's create something exceptional together.</p>
+            </div>
+
+            <button class="cta-button" onclick="openBookModal()">
+                <span class="label-primary">View Plans & Pricing</span>
+                <span class="label-secondary">Let's go</span>
+            </button>
+
+            <div class="projects-marquee">
+                <div class="marquee-track">
+                    <div class="marquee-item">
+                        <img src="https://framerusercontent.com/images/BPp8XPkpbHxbN0hPNFioJ4DE77A.png" alt="LensRef">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://framerusercontent.com/images/S99DJAeZh2BALqWKamKdo2Kn6DQ.png" alt="Realione">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://framerusercontent.com/images/rIcP3eFPlA8GRDhBau8zj5ApmI.webp" alt="Solomaze">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://framerusercontent.com/images/31INRFd8CO7VXvGsdzUMFHO4.webp" alt="Tamber">
+                    </div>
+                    <div class="marquee-item">
+                        <img src="https://framerusercontent.com/images/ErzbP0UcBAxlnChUCF1LkB25huE.webp" alt="Mobile UI">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services section -->
+        <section id="services" class="services-section">
+            <h2>Services</h2>
+            <p class="section-subtitle">What I can do for your business</p>
+
+            <div class="services-grid">
+                <div class="service-card" data-service="design">
+                    <div class="service-image">
+                        <img src="https://framerusercontent.com/images/XcjrNzqC8EY3PMqW0mk7tZH1Ueo.webp" alt="Website Design">
+                    </div>
+                    <h4>Website Design</h4>
+                    <p>Beautiful, user-friendly websites that convert visitors into customers.</p>
+                </div>
+                <div class="service-card" data-service="app">
+                    <div class="service-image">
+                        <img src="https://framerusercontent.com/images/VOlNTKfhaqt9YFa7xBr9k67A.webp" alt="App Design">
+                    </div>
+                    <h4>App Design</h4>
+                    <p>Intuitive mobile and web apps designed for optimal user experience.</p>
+                </div>
+                <div class="service-card" data-service="framer">
+                    <div class="service-image">
+                        <img src="https://framerusercontent.com/images/ossJG0Ehv0taarVErje2YQmeqKQ.webp" alt="Framer Development">
+                    </div>
+                    <h4>Framer Development</h4>
+                    <p>Interactive prototypes and production-ready Framer websites.</p>
+                </div>
+                <div class="service-card" data-service="branding">
+                    <div class="service-image">
+                        <img src="https://framerusercontent.com/images/r6rgBU3bXIOEWz5frnW2OUYQ.webp" alt="Branding">
+                    </div>
+                    <h4>Branding</h4>
+                    <p>Complete brand identities that make your business stand out.</p>
+                </div>
+                <div class="service-card" data-service="decks">
+                    <div class="service-image">
+                        <img src="https://framerusercontent.com/images/QqXemKem3Ae4OzhEHV8p7ummtBY.webp" alt="Pitch Decks">
+                    </div>
+                    <h4>Pitch Decks</h4>
+                    <p>Compelling presentation decks that impress investors and stakeholders.</p>
+                </div>
+                <div class="service-card" data-service="logos">
+                    <div class="service-image">
+                        <img src="https://framerusercontent.com/images/XDqBGLB98rTpv6AJgBUphRpfnjQ.webp" alt="Logos">
+                    </div>
+                    <h4>Logos & Graphics</h4>
+                    <p>Distinctive visual identity elements that resonate with your audience.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects section -->
+        <section id="projects" class="projects-section">
+            <h2>Featured Projects</h2>
+            <p class="section-subtitle">Selected works showcasing design excellence</p>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://framerusercontent.com/images/6sb1JjYXS6TV4Lk4wuybSLhLYvA.png" alt="Sienna">
+                    </div>
+                    <div class="project-info">
+                        <img src="https://framerusercontent.com/images/qPDvMqjz7jsJRjTb3AzYMAxqtQA.svg" alt="Sienna Logo" class="project-logo">
+                        <div>
+                            <h4>Sienna</h4>
+                            <p>Premium luxury brand website with elegant design system</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://framerusercontent.com/images/lGU6LhhlX7UVolkKorteot0QMI.png" alt="Growly">
+                    </div>
+                    <div class="project-info">
+                        <img src="https://framerusercontent.com/images/LLGE1p1zXKMIhiXJxukmJOqn94.svg" alt="Growly Logo" class="project-logo">
+                        <div>
+                            <h4>Growly</h4>
+                            <p>Growth-focused SaaS platform with modern UI</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://framerusercontent.com/images/CLZhCPMlL2EPY75pz7qo4vhGGzw.png" alt="Glidex">
+                    </div>
+                    <div class="project-info">
+                        <img src="https://framerusercontent.com/images/3UBhuourpwlCeqx03V6QWYkok.svg" alt="Glidex Logo" class="project-logo">
+                        <div>
+                            <h4>Glidex</h4>
+                            <p>Streamlined collaboration tool with intuitive interface</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://framerusercontent.com/images/EVgp4FfBKeWyGi51Bui2IUDZsG0.png" alt="Aether Studio">
+                    </div>
+                    <div class="project-info">
+                        <img src="https://framerusercontent.com/images/gYoAsCKXdkDg7dbQ7ETRorhhA0.svg" alt="Aether Studio Logo" class="project-logo">
+                        <div>
+                            <h4>Aether Studio</h4>
+                            <p>Creative studio portfolio with immersive experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://framerusercontent.com/images/6WFXJKIrqOV3OI4Ic0ghq3vf0fw.png" alt="VaultX">
+                    </div>
+                    <div class="project-info">
+                        <img src="https://framerusercontent.com/images/zRnuXrGDox7dVChfMCVhCEI6bZA.svg" alt="VaultX Logo" class="project-logo">
+                        <div>
+                            <h4>VaultX</h4>
+                            <p>Secure financial platform with premium aesthetics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials section -->
+        <section id="testimonials" class="testimonials-section">
+            <h2>Client Love</h2>
+            <p class="section-subtitle">What clients say about working with me</p>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://framerusercontent.com/images/QfNceFUxWgH3y9ILTvFqZbeg15s.png" alt="Emily Carter">
+                        </div>
+                        <div>
+                            <h5>Emily Carter</h5>
+                            <p class="text-small">CEO, StartupX</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Jax completely transformed our website. The design is beautiful and the functionality is flawless. Highly recommend!"</p>
+                    <div class="star-rating">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://framerusercontent.com/images/Nxtk6CxdWWttPY9LfiUhDyF9s.jpg" alt="James Reynolds">
+                        </div>
+                        <div>
+                            <h5>James Reynolds</h5>
+                            <p class="text-small">Product Manager, TechCorp</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Working with Jax was an absolute pleasure. They understood our vision and delivered beyond expectations."</p>
+                    <div class="star-rating">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://framerusercontent.com/images/HllViW8rE8Id8c20Q059nWey7ck.png" alt="Sophia Martinez">
+                        </div>
+                        <div>
+                            <h5>Sophia Martinez</h5>
+                            <p class="text-small">Founder, CreativeHub</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Exceptional work. Jax has a keen eye for detail and delivers projects on time. A true professional."</p>
+                    <div class="star-rating">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://framerusercontent.com/images/fyfIz5kF0SZptIxKsUwkCMV6uZo.jpg" alt="Michael Thompson">
+                        </div>
+                        <div>
+                            <h5>Michael Thompson</h5>
+                            <p class="text-small">Director, Digital Agency</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Jax's design work is outstanding. They brought our brand to life in ways we never imagined possible."</p>
+                    <div class="star-rating">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://framerusercontent.com/images/nJJulDQPnkB9bUDvfeq7oOtU.png" alt="Olivia Bennett">
+                        </div>
+                        <div>
+                            <h5>Olivia Bennett</h5>
+                            <p class="text-small">Founder, Digital Studio</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"A game-changer for our business. The attention to detail and creativity is unmatched. Would definitely work together again!"</p>
+                    <div class="star-rating">
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process section -->
+        <section class="process-section">
+            <h2>My Process</h2>
+            <p class="section-subtitle">How I bring your project to life</p>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <h4>Discovery & Strategy</h4>
+                    <p>Understanding your vision, goals, and target audience to create a solid foundation.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <h4>Design & Prototyping</h4>
+                    <p>Creating beautiful mockups and interactive prototypes for your approval.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <h4>Development & Implementation</h4>
+                    <p>Building your project with clean, optimized code and best practices.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <h4>Testing & Launch</h4>
+                    <p>Rigorous testing and optimization before your project goes live.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing section -->
+        <section class="pricing-section">
+            <h2>Pricing Plans</h2>
+            <p class="section-subtitle">Flexible packages to suit your needs</p>
+
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h4>Starter</h4>
+                    <div class="price">$2,500</div>
+                    <p class="text-small">Perfect for small projects</p>
+                    <ul class="pricing-features">
+                        <li>✓ 1 Landing Page</li>
+                        <li>✓ Mobile Responsive</li>
+                        <li>✓ 2 Revision Rounds</li>
+                        <li>✓ Basic SEO</li>
+                    </ul>
+                    <button class="cta-button" onclick="openBookModal()">
+                        <span class="label-primary">Get Started</span>
+                        <span class="label-secondary">Book now</span>
+                    </button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="badge">Most Popular</div>
+                    <h4>Professional</h4>
+                    <div class="price">$5,000</div>
+                    <p class="text-small">Best for growing businesses</p>
+                    <ul class="pricing-features">
+                        <li>✓ 5-page Website</li>
+                        <li>✓ Mobile Responsive</li>
+                        <li>✓ Unlimited Revisions</li>
+                        <li>✓ Advanced SEO</li>
+                        <li>✓ Contact Forms</li>
+                    </ul>
+                    <button class="cta-button" onclick="openBookModal()">
+                        <span class="label-primary">Get Started</span>
+                        <span class="label-secondary">Book now</span>
+                    </button>
+                </div>
+
+                <div class="pricing-card">
+                    <h4>Enterprise</h4>
+                    <div class="price">Custom</div>
+                    <p class="text-small">For large-scale projects</p>
+                    <ul class="pricing-features">
+                        <li>✓ Unlimited Pages</li>
+                        <li>✓ E-commerce Integration</li>
+                        <li>✓ Advanced Features</li>
+                        <li>✓ Ongoing Support</li>
+                        <li>✓ Custom Solutions</li>
+                    </ul>
+                    <button class="cta-button" onclick="openBookModal()">
+                        <span class="label-primary">Get Started</span>
+                        <span class="label-secondary">Let's talk</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Toolkit section -->
+        <section id="toolkit" class="toolkit-section">
+            <h2>My Toolkit</h2>
+            <p class="section-subtitle">Tools and technologies I work with</p>
+
+            <div class="toolkit-grid">
+                <div class="toolkit-item">
+                    <img src="https://framerusercontent.com/images/CQXNjahUzpgM2PkGW8SjXpIJVuE.svg" alt="Figma">
+                    <p>Figma</p>
+                </div>
+                <div class="toolkit-item">
+                    <img src="https://framerusercontent.com/images/Fm4HTnDiAfTAPGdv6ev7IIY33Gg.svg" alt="Framer">
+                    <p>Framer</p>
+                </div>
+                <div class="toolkit-item">
+                    <img src="https://framerusercontent.com/images/LrS6m2E45k3KAX4bIQzaYXDRE.svg" alt="Photoshop">
+                    <p>Photoshop</p>
+                </div>
+                <div class="toolkit-item">
+                    <img src="https://framerusercontent.com/images/HXQLiEPMTN2leugfK9g55OkrbBc.svg" alt="Illustrator">
+                    <p>Illustrator</p>
+                </div>
+                <div class="toolkit-item">
+                    <img src="https://framerusercontent.com/images/wc4L6wT5EbVghZmJAt7WBGhMOE.svg" alt="Slack">
+                    <p>Slack</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ section -->
+        <section id="faq" class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <p class="section-subtitle">Common questions about my services</p>
+
+            <div class="faq-items">
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <h5>What is your typical project timeline?</h5>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Most projects take between 2-6 weeks depending on complexity. I always provide a detailed timeline during the discovery phase.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <h5>Do you offer revisions after completion?</h5>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Yes! All packages include revision rounds. For the Professional plan, you get unlimited revisions for 30 days after launch.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <h5>Can you work with my existing design?</h5>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Absolutely! I can work from your existing designs, brand guidelines, or we can start from scratch. It's entirely flexible.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <h5>What's your refund policy?</h5>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>I offer a 100% satisfaction guarantee. If you're not happy with the work, we'll work together to make it right.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <h5>Do you provide website maintenance?</h5>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Yes, I offer ongoing maintenance and support packages to keep your site secure and up-to-date.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger">
+                        <h5>How do I get started?</h5>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Simply click the "Get Started" button or reach out through the contact form. Let's discuss your project!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter section -->
+        <section class="newsletter-section">
+            <h2>Stay Updated</h2>
+            <p class="section-subtitle">Get design tips and project updates delivered to your inbox</p>
+
+            <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="cta-button">
+                    <span class="label-primary">Subscribe</span>
+                    <span class="label-secondary">Join</span>
+                </button>
+            </form>
+        </section>
+
+        <!-- Contact/Footer section -->
+        <footer class="footer-section">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h5>Jax Orion</h5>
+                    <p>Web Designer & Developer</p>
+                    <p class="text-small">Creating digital experiences that matter.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h5>Follow Me</h5>
+                    <div class="social-links">
+                        <a href="https://twitter.com" class="social-link" title="Twitter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="m3 21 7.548-7.548M21 3l-7.548 7.548m0 0L8 3H3l7.548 10.452m2.904-2.904L21 21h-5l-5.452-7.548"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com" class="social-link" title="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com" class="social-link" title="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002M7 8.48H3V21h4zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h5>Contact</h5>
+                    <p class="text-small">
+                        <a href="mailto:hello@jaxorion.com">hello@jaxorion.com</a>
+                    </p>
+                    <p class="text-small">
+                        <a href="tel:+1234567890">+1 (234) 567-890</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="text-small">© 2024 Jax Orion. All rights reserved.</p>
+                <div class="footer-links-bottom">
+                    <a href="#" class="text-small">Privacy Policy</a>
+                    <a href="#" class="text-small">Terms of Service</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Book Modal -->
+    <div id="bookModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeBookModal()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            <h3>Let's Work Together</h3>
+            <p>Fill out the form below and I'll get back to you within 24 hours.</p>
+
+            <form onsubmit="handleBookingSubmit(event)">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Project Title" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">
+                    <span class="label-primary">Send Message</span>
+                    <span class="label-secondary">Go</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
